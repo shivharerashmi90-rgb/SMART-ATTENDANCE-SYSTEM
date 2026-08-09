@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>SmartAttend</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>📚 SmartAttend</h2>
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#students">Students</a>
+        <a href="#reports">Reports</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Smart Attendance<br>Management System</h1>
+        <p>Manage student attendance easily and track performance.</p>
+        <button onclick="showMessage()">Start Attendance</button>
+    </div>
+    <div class="hero-icon">🎓</div>
+</section>
+
+<section id="dashboard">
+    <h2>📊 Attendance Dashboard</h2>
+
+    <div class="cards">
+        <div class="card">👨‍🎓<h3>Total Students</h3><b>50</b></div>
+        <div class="card">✅<h3>Present Today</h3><b>42</b></div>
+        <div class="card">❌<h3>Absent Today</h3><b>8</b></div>
+        <div class="card">📈<h3>Average Attendance</h3><b>84%</b></div>
+    </div>
+</section>
+
+<section id="students">
+    <h2>👨‍🎓 Student Attendance</h2>
+
+    <input id="search" placeholder="Search student..."
+           onkeyup="searchStudent()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Roll</th>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Attendance</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable">
+
+            <tr>
+                <td>101</td>
+                <td>Aarav Sharma</td>
+                <td>Java</td>
+                <td>92%</td>
+                <td class="present">Present</td>
+                <td><button onclick="markAbsent(this)">Absent</button></td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Priya Singh</td>
+                <td>Java</td>
+                <td>78%</td>
+                <td class="present">Present</td>
+                <td><button onclick="markAbsent(this)">Absent</button></td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Rahul Verma</td>
+                <td>Database</td>
+                <td>65%</td>
+                <td class="warning">Low Attendance</td>
+                <td><button onclick="markAbsent(this)">Absent</button></td>
+            </tr>
+
+            <tr>
+                <td>104</td>
+                <td>Anjali Patel</td>
+                <td>Operating System</td>
+                <td>88%</td>
+                <td class="present">Present</td>
+                <td><button onclick="markAbsent(this)">Absent</button></td>
+            </tr>
+
+        </tbody>
+    </table>
+</section>
+
+<section id="reports">
+    <h2>⚠️ Attendance Alert</h2>
+    <div class="alert">
+        Rahul Verma has only <b>65%</b> attendance.
+    </div>
+</section>
+<section class="risk">
+    <h2>🤖 Smart Attendance Risk Analysis</h2>
+
+    <div class="risk-box">
+        <h3>Rahul Verma</h3>
+        <p>Current Attendance: <b>65%</b></p>
+        <p class="danger">
+            ⚠️ High Risk: Attendance is below 75%.
+        </p>
+        <p>
+            Recommendation: Attend upcoming classes regularly
+            to improve attendance.
+        </p>
+    </div>
+</section>
+<footer>
+    © 2026 SmartAttend | Attendance Management System
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
